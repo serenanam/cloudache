@@ -1,0 +1,19 @@
+.screen{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:48px 36px;text-align:center;color:#fff;background:linear-gradient(180deg,#424783 0%,#4d528f 45%,#9e8fb4 100%)}
+.welcome-screen h1{font-size:34px;margin:8vh 0 4px}.welcome-screen p{margin:0}
+.screen .cloud-face{width:150px;margin:40px auto}
+.screen .pitch{line-height:1.6;margin-bottom:24px}
+.screen .pill,.profile .pill{min-width:150px;align-self:center}
+.auth-form{width:min(100%,320px);display:flex;flex-direction:column;gap:18px;margin-top:14vh;font-size:13px}
+.auth-form h2{font-size:20px;margin:0 0 14px}.auth-form p{margin:0;min-height:18px}
+.auth-form input{background:none;border:0;border-bottom:1px solid #ffffff90;color:#fff;padding:8px 2px}
+.auth-form input::placeholder{color:#e2e0f2}
+.link{background:none;border:0;color:#fff;text-decoration:underline;padding:0}
+.profile{display:flex;flex-direction:column;gap:14px;text-align:center}
+.profile h1{font-size:24px;margin:0 0 10px}
+.box{border:1px solid #ffffff70;border-radius:8px;background:none;color:#fff;padding:14px;text-align:left}
+.row{display:flex;align-items:center;gap:12px}
+.who{flex:1;display:grid;font-size:13px}.who small{opacity:.85}
+.dot{width:34px;height:34px;border-radius:50%;background:#d9d9de}
+form.box{display:flex;flex-direction:column;gap:14px}
+.box label{display:grid;gap:6px;font-size:12px}
+.box input{background:none;border:1px solid #ffffff70;border-radius:7px;color:#fff;padding:9px;width:100%}
